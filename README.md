@@ -8,7 +8,7 @@ OutageProof sits in the background and checks your connection every few seconds 
 - Log of every outage: start, end, length, local-network status
 - One-click PDF report to attach to a provider complaint
 - Adjustable check interval and minimum outage length
-- 100% local: no account, no uploads
+- Local monitoring: no account, no uploads; only license activation needs an internet connection
 
 ## Download
 
@@ -18,6 +18,14 @@ Get `OutageProof-x.y.z-win-x64.zip` from the latest release, unzip anywhere, and
 
 Windows 10 or 11, 64-bit.
 
+## License
+
+Monitoring and the live log are free. PDF report export requires a one-time license from [Gumroad](https://murabyte.gumroad.com/l/outageproof); the key is emailed automatically after checkout and activates up to 3 PCs.
+
 ## Privacy
 
-OutageProof only connects to the public servers you configure (default: Cloudflare, Google, Quad9) to test connectivity. Nothing else is sent anywhere.
+OutageProof connects to the public servers you configure (default: Cloudflare, Google, Quad9) to test connectivity, and to Gumroad to activate and verify your license. Nothing else is sent anywhere.
+
+## Support
+
+Message us through Gumroad.
