@@ -20,7 +20,7 @@ Windows 10 or 11, 64-bit.
 
 ## License
 
-Monitoring and the live log are free. PDF report export requires a one-time license from [Gumroad](https://murabyte.gumroad.com/l/outageproof); the key is emailed automatically after checkout and activates up to 3 PCs.
+Monitoring and the live log are free. PDF report export requires a one-time license from [Gumroad](https://murabyte.gumroad.com/l/outageproof); the key is emailed automatically after checkout and activates one computer (bound to its Machine ID).
 
 ## Privacy
 
@@ -28,4 +28,4 @@ OutageProof connects to the public servers you configure (default: Cloudflare, G
 
 ## Support
 
-Message us through Gumroad.
+Message us through Gumroad. To move a license to a new computer, include your Machine ID (shown in the activation dialog).
